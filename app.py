@@ -6,7 +6,8 @@ import plotly.express as px
 st.header("Dashboard de Análise de Veículos")
 
 # Lendo a base de dados oficial
-car_data = pd.read_csv("vehicles.csv")
+car_data = pd.read_csv(
+    "https://practicum-content.s3.us-west-1.amazonaws.com/datasets/vehicles_us.csv")
 
 # Exibindo a quantidade total de veículos da base
 st.write(
